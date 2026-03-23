@@ -1,0 +1,17 @@
+node_modules/
+dist/
+
+# Local environment files
+.env*
+!.env.example
+
+# Generated research output
+research-*.md
+
+# Editor / OS metadata
+.idea/
+*.iml
+.DS_Store
+
+# Misc local noise
+*.log
